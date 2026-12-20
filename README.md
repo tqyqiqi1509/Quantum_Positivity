@@ -1,12 +1,12 @@
-# 正性猜想的进展（6.3-astra出现之后）
+# Progress on the Positivity Conjecture (Since the Introduction of 6.3-astra)
 
-本仓库记录正性猜想的研究进展，将持续更新。
+This repository documents research progress on the positivity conjecture and will continue to be updated.
 
-## 研究路线图（置顶，定期更新）
+## Research Roadmap (Pinned, Updated Regularly)
 
-- [Quantum_Positivity_Roadmap.zip](./Quantum_Positivity_Roadmap.zip) — 2026-12-20 更新
+- [Quantum_Positivity_Roadmap.zip](./Quantum_Positivity_Roadmap.zip) — Updated on 2026-12-20
 
-## 历次研究进展
+## Research Progress by Round
 
 - **2026-12-19** — [Quantum_Positivity_round1.zip](./Quantum_Positivity_round1.zip)
 - **2026-12-20** — [Quantum_Positivity_round2.zip](./Quantum_Positivity_round2.zip)
